@@ -61,22 +61,106 @@ Your adventure starts here. Make your mark, build your legacy, and become part o
 
 ---
 
-## ⚙️ Server Commands
+## Roles & Permissions
 
-### Essentials
+Server permissions are determined by your assigned role. Higher-level roles inherit permissions from the roles below them, in addition to their own exclusive permissions.
 
-| Command | Description |
-|--------|------------|
-| `/spawn` | Teleports you to spawn |
-| `/tpa <target-player>` | Sends a TPA request to a user to TP to |
-| `/tpahere <target-player>` | Sends a TPA request for a user to TP to you |
-| `/tpaccept <target-player>` | Accepts the TPA request |
-| `/tpdeny <target-player>` | Denies the TPA request |
-| `/sethome <home-name>` | Sets a home for the user |
-| `/home <home-name>` | TP's to the home |
-| `/home delete <home-name>` | Deletes the home |
-| `/warp <warp-name>` | TP's to an Admin sanctioned warp point |
-| `/back` | Brings you back to your previous location pre-tp |
-| `/tpr` | Randomly telports you in the world, useful for exploring |
+### Verified
 
----
+The default role for verified members of the community.
+
+**Available Commands:**
+- `/afk`
+- `/back`
+- `/delhome`
+- `/home`
+- `/link`
+- `/mail`
+- `/playtime`
+- `/randomtp`
+- `/renamehome`
+- `/rules`
+- `/sethome`
+- `/spawn`
+- `/tpa`
+- `/tpaccept`
+- `/tpahere`
+- `/tpdeny`
+- `/tptoggle`
+- `/warp`
+- `/warpinfo`
+
+### Nephew
+
+**Inherited Roles:** Verified
+
+**Additional Commands:**
+- `/workbench`
+
+### Server Booster
+
+**Inherited Roles:** Verified, Nephew
+
+**Additional Commands:**
+- `/grindstone`
+- `/loom`
+- `/stonecutter`
+- `/enderchest`
+
+### Jrizzy
+
+**Inherited Roles:** Verified, Nephew, Server Booster
+
+**Additional Commands:**
+- `/anvil`
+- `/beezooka`
+- `/cartographytable`
+- `/mute`
+- `/fly`
+- `/kick`
+- `/kittycannon`
+- `/lightning`
+- `/nick`
+- `/playtime.others`
+- `/setwarp`
+- `/smithingtable`
+- `/tempban`
+- `/tempbanip`
+- `/unban`
+- `/unbanip`
+- `/vanish`
+
+### Admin
+
+**Inherited Roles:** Verified, Nephew, Server Booster, Jrizzy
+
+**Additional Commands:**
+- `/ban`
+- `/banip`
+- `/feed`
+- `/heal`
+- `/repair`
+- `/setspawn`
+
+### Server Administrator
+
+**Inherited Roles:** Verified, Nephew, Server Booster, Jrizzy, Admin
+
+**Additional Permission Nodes:**
+- `worldedit.*`
+- `minecraft.*`
+
+## Role Hierarchy
+
+Server roles are listed below from lowest to highest permission level:
+
+1. Verified
+2. Nephew
+3. Server Booster
+4. Jrizzy
+5. Admin
+6. Server Administrator
+
+Each role inherits all permissions from the preceding roles.
+
+If your assigned role or permissions are incorrect, please submit a ticket through the Discord server.
