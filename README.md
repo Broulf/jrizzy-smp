@@ -27,7 +27,6 @@ Your adventure starts here. Make your mark, build your legacy, and become part o
 
 | Plugin | Link |
 |-----|------|
-| AntiXray | https://modrinth.com/plugin/anti_xray |
 | Chunky | https://modrinth.com/plugin/chunky |
 | CommandBlocker | https://modrinth.com/plugin/commandblocker |
 | CoreProtect | https://www.coreprotect.net/ |
