@@ -72,7 +72,7 @@ Your adventure starts here. Make your mark, build your legacy, and become part o
 | `/tpahere <target-player>` | Sends a TPA request for a user to TP to you |
 | `/tpaccept <target-player>` | Accepts the TPA request |
 | `/tpdeny <target-player>` | Denies the TPA request |
-| `/home set <home-name>` | Sets a home for the user |
+| `/sethome <home-name>` | Sets a home for the user |
 | `/home <home-name>` | TP's to the home |
 | `/home delete <home-name>` | Deletes the home |
 | `/warp <warp-name>` | TP's to an Admin sanctioned warp point |
