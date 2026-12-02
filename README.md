@@ -23,6 +23,12 @@ Want to become part of the adventure? Catch JRIZZY live on Twitch and join the o
 
 Your adventure starts here. Make your mark, build your legacy, and become part of **The JRIZZY SMP**!
 
+## 🧬 World Details
+- **Seed:** `-8021755361276700313`
+- **Live Map:** https://map.yaptopia.blog
+
+---
+
 ## 🔧 Server Plugins
 
 | Plugin | Link |
